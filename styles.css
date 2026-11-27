@@ -182,31 +182,46 @@ a {
 }
 
 .bios {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
+  display: block;
+  width: 100%;
 }
 
-.bio {
-  display: flex;
-  flex-direction: row;
-  align-items: flex-start;
-  gap: 1.25rem;
+.bios .bio {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 0 1rem;
+  overflow: hidden;
+}
+
+.bio-row {
+  display: table;
+  width: 100%;
+  table-layout: auto;
+}
+
+.bio-photo-cell {
+  display: table-cell;
+  width: 5.5rem;
+  vertical-align: top;
+  padding-right: 1rem;
+}
+
+.bio-copy {
+  display: table-cell;
+  vertical-align: top;
+  width: 100%;
 }
 
 .bio-photo {
-  flex: 0 0 10.5rem;
-  width: 10.5rem;
-  height: 14rem;
+  display: block;
+  width: 5.5rem;
+  height: 7rem;
+  max-width: 5.5rem;
   object-fit: cover;
   object-position: center top;
   border-radius: 0.35rem;
   background: #111;
-}
-
-.bio-copy {
-  min-width: 0;
-  flex: 1;
 }
 
 .bio-copy h3 {
@@ -335,13 +350,14 @@ button[type="submit"]:hover {
     font-size: 1.55rem;
   }
 
-  .bio {
-    flex-direction: column;
+  .bio-photo-cell,
+  .bio-copy {
+    display: block;
+    width: auto;
+    padding-right: 0;
   }
 
   .bio-photo {
-    flex-basis: auto;
-    width: 10.5rem;
-    max-width: 100%;
+    margin-bottom: 0.75rem;
   }
 }
