@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Custom work — SEAL Team Designs</title>
+    <meta
+      name="description"
+      content="SEAL Team Designs also designs custom apps and productivity systems. Use this form to start a conversation."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap brand">
+        <a href="./">
+          <h1>SEAL Team Designs</h1>
+          <span class="llc">LLC</span>
+        </a>
+        <nav aria-label="Primary">
+          <a href="./">Company</a>
+          <a href="./travel-hub.html">SEAL Travel Hub</a>
+          <a href="./trick-track.html">Trick Track</a>
+          <a href="./custom.html" aria-current="page">Custom work</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="content" class="wrap">
+      <section class="hero">
+        <h2>Custom apps and productivity systems</h2>
+        <p class="lede">
+          Besides our own products, we design software for customers who have a specific problem
+          and need a system that fits how they work.
+        </p>
+      </section>
+
+      <h2>How we work</h2>
+      <p>
+        We start with the problem, not a stack of features. If an existing tool already solves it,
+        we will say so. If a small custom app, a focused web system, or a productivity workflow
+        would remove real friction, we will say that too — and what it would take to find out.
+      </p>
+      <p>Typical fits:</p>
+      <ul>
+        <li>A process that lives in email, spreadsheets, and memory, and keeps breaking.</li>
+        <li>A small team that needs a shared system, not a generic platform they will never finish configuring.</li>
+        <li>An operational tool that has to be clear on a phone as well as a desk.</li>
+      </ul>
+      <p>
+        We are a small LLC. We take on work we can stand behind. The form below is an intake, not a
+        quote and not a commitment on either side.
+      </p>
+
+      <h2>Tell us about the problem</h2>
+      <p class="note">
+        Submissions go to
+        <a href="mailto:sealteamdesigns@gmail.com">sealteamdesigns@gmail.com</a>.
+        If the form does not send, email us directly.
+      </p>
+
+      <div class="card">
+        <form
+          action="https://formsubmit.co/sealteamdesigns@gmail.com"
+          method="POST"
+        >
+          <input type="hidden" name="_subject" value="SEAL Team Designs — custom work inquiry" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_captcha" value="true" />
+          <input type="text" name="_honey" style="display: none" tabindex="-1" autocomplete="off" />
+          <input type="hidden" name="_next" value="" id="thanks-next" />
+
+          <label for="name">Your name</label>
+          <input id="name" name="name" required autocomplete="name" />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required autocomplete="email" />
+
+          <label for="org">Organization (optional)</label>
+          <input id="org" name="organization" autocomplete="organization" />
+
+          <label for="kind">What are you considering?</label>
+          <select id="kind" name="kind" required>
+            <option value="">Select one</option>
+            <option value="custom-app">A custom app</option>
+            <option value="productivity-system">A productivity / operations system</option>
+            <option value="unsure">Not sure yet — we have a problem</option>
+            <option value="other">Something else</option>
+          </select>
+
+          <label for="problem">What problem are you trying to solve?</label>
+          <textarea
+            id="problem"
+            name="problem"
+            required
+            placeholder="Who is involved, what happens today, and what “better” would look like."
+          ></textarea>
+
+          <label for="timing">Timing (optional)</label>
+          <input id="timing" name="timing" placeholder="e.g. exploring, this quarter, no rush" />
+
+          <button type="submit">Send inquiry</button>
+        </form>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>
+          SEAL Team Designs LLC ·
+          <a href="mailto:sealteamdesigns@gmail.com">sealteamdesigns@gmail.com</a>
+        </p>
+      </div>
+    </footer>
+    <script>
+      document.getElementById("thanks-next").value =
+        new URL("thanks.html", window.location.href).href;
+    </script>
+  </body>
+</html>
