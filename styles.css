@@ -195,22 +195,18 @@ a {
 }
 
 .bio-row {
-  display: table;
-  width: 100%;
-  table-layout: auto;
+  display: block;
+  overflow: hidden;
 }
 
 .bio-photo-cell {
-  display: table-cell;
+  float: left;
   width: 5.5rem;
-  vertical-align: top;
-  padding-right: 1rem;
+  margin: 0 1rem 0.35rem 0;
 }
 
 .bio-copy {
-  display: table-cell;
-  vertical-align: top;
-  width: 100%;
+  display: block;
 }
 
 .bio-photo {
@@ -350,14 +346,4 @@ button[type="submit"]:hover {
     font-size: 1.55rem;
   }
 
-  .bio-photo-cell,
-  .bio-copy {
-    display: block;
-    width: auto;
-    padding-right: 0;
-  }
-
-  .bio-photo {
-    margin-bottom: 0.75rem;
-  }
 }
