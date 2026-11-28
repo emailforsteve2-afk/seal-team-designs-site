@@ -1,4 +1,4 @@
-# SEAL Team Designs LLC — public site
+# SEAL Software Development LLC — public site
 
 Company site: who we are, SEAL Travel Hub, Trick Track, and custom-work intake.
 
