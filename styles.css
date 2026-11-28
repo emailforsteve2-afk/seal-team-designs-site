@@ -9,6 +9,10 @@
   --line: #d5dae0;
   --felt: #0b3d2e;
   --cream: #f4ecd8;
+  --font: Georgia, "Times New Roman", serif;
+  --text-size: 1.05rem;
+  --h2-size: 1.5rem;
+  --h3-size: 1.2rem;
 }
 
 * {
@@ -23,7 +27,8 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--font);
+  font-size: var(--text-size);
   line-height: 1.55;
 }
 
@@ -121,13 +126,10 @@ nav a[aria-current="page"] {
 
 .hero h2 {
   margin: 0 0 0.75rem;
-  font-size: 2rem;
-  font-weight: normal;
   line-height: 1.25;
 }
 
 .lede {
-  font-size: 1.15rem;
   color: var(--muted);
   max-width: 40rem;
 }
@@ -137,13 +139,16 @@ main {
 }
 
 h2 {
-  font-size: 1.35rem;
+  font-family: var(--font);
+  font-size: var(--h2-size);
   font-weight: normal;
   margin: 2.1rem 0 0.6rem;
 }
 
 h3 {
-  font-size: 1.12rem;
+  font-family: var(--font);
+  font-size: var(--h3-size);
+  font-weight: normal;
   margin: 1.4rem 0 0.4rem;
 }
 
@@ -186,7 +191,8 @@ a {
 }
 
 .card a.more {
-  font-family: system-ui, sans-serif;
+  font-family: var(--font);
+  font-size: var(--text-size);
   font-weight: 650;
   text-decoration: none;
 }
@@ -257,8 +263,8 @@ a {
 }
 
 .note {
-  font-family: system-ui, sans-serif;
-  font-size: 0.92rem;
+  font-family: var(--font);
+  font-size: var(--text-size);
   color: var(--muted);
 }
 
@@ -353,11 +359,4 @@ button[type="submit"]:hover {
 
 .site-footer a {
   color: var(--muted);
-}
-
-@media (max-width: 640px) {
-  .hero h2 {
-    font-size: 1.55rem;
-  }
-
 }
