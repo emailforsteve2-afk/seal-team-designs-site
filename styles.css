@@ -131,7 +131,6 @@ nav a[aria-current="page"] {
 
 .lede {
   color: var(--muted);
-  max-width: 40rem;
 }
 
 main {
